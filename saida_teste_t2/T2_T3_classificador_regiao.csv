@@ -1,0 +1,4 @@
+﻿Recorte;Acurácia (só clima);Acurácia desvio;Acerto do acaso (maior região);Vezes melhor que o acaso;Acerto – East Asia & Pacific;Acerto – Europe & Central Asia;Acerto – Latin America & Caribbean;Acerto – Middle East & North Africa;Acerto – North America;Acerto – South Asia;Acerto – Sub-Saharan Africa
+País;0,638;0,063;0,281;2,275;0,267;0,811;0,273;0,889;0,0;0,0;0,872
+Capitais;0,615;0,085;0,285;2,162;0,0;0,917;0,2;0,778;0,0;0,0;0,811
+Cidades;0,457;0,141;0,255;1,79;0,273;0,837;0,181;0,663;0,054;0,662;0,325

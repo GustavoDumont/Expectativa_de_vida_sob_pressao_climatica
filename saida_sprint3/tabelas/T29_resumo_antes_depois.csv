@@ -1,0 +1,10 @@
+﻿Item;Antes;Depois;Tratamento
+Linhas da base de clima;669.312;167.328;"Só valor esperado; aba Nosso Escopo ignorada"
+Riscos climáticos;14;9;"−2 inconsistentes; 4 de temperatura → índice de calor"
+Valores −9999 (valor esperado);1691;0;Convertidos em vazio
+Países com seca média negativa;51;0;Efeito do −9999
+Linhas deslocadas (expectativa);17;0;Nome remontado e valores realinhados
+Números sem vírgula decimal;15906;0;Vírgula recolocada
+Picos implausíveis;11;9;Corrigidos, exceto crises reais
+Nomes de cidade com erro;3;0;Recuperados da aba de indicadores
+Países nas duas bases;140;139;Sem par: Taiwan

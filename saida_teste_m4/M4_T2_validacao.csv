@@ -1,0 +1,10 @@
+﻿Recorte;Versão;R²;R² desvio;MAE (anos);n
+País;A – Original;0,338;0,115;6,306;139
+País;B – Sem vetores;0,223;0,11;6,787;139
+País;C – Monotônico;0,2;0,193;6,68;139
+Capitais;A – Original;0,253;0,143;6,551;130
+Capitais;B – Sem vetores;0,133;0,152;7,137;130
+Capitais;C – Monotônico;0,131;0,222;6,976;130
+Cidades;A – Original;0,074;0,271;5,442;991
+Cidades;B – Sem vetores;0,01;0,328;5,548;991
+Cidades;C – Monotônico;-0,037;0,306;5,597;991

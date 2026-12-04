@@ -1,0 +1,5 @@
+﻿Modelo;R²;R² desvio;MAE (anos);M2 melhor que M1
+M0 – Só renda;0,683;0,092;4,044;
+M1 – Renda + clima;0,702;0,093;3,92;
+M2 – Renda + clima + interação;0,714;0,089;3,894;58% das rodadas
+M3 – Interação com sinais restritos;0,715;0,094;3,827;

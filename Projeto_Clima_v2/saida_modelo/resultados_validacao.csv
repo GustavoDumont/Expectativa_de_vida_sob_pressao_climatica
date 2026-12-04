@@ -1,0 +1,9 @@
+variáveis,modelo,R²,R² desvio,MAE (anos)
+Só clima,Referência (média),-0.063,0.086,8.191
+Só clima,Ridge (linear),0.038,0.393,7.219
+Só clima,Random Forest,0.337,0.1,6.186
+Só clima,Gradient Boosting,0.35,0.124,5.935
+Clima + socioeconômico,Referência (média),-0.063,0.086,8.191
+Clima + socioeconômico,Ridge (linear),0.796,0.094,3.162
+Clima + socioeconômico,Random Forest,0.8,0.087,3.147
+Clima + socioeconômico,Gradient Boosting,0.793,0.089,3.239

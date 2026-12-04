@@ -1,0 +1,31 @@
+﻿unidade_id;city;country;regiao;faixa;latitude;longitude;pop;Δ (anos);Δ índice de calor;Δ dias de malária
+468;Hargeisa;Somalia;Sub-Saharan Africa;Baixa;9,56;44,06;1228395,62;-4,64;0,17;25,5
+466;Ta'izz;Yemen;Middle East & North Africa;Baixa;13,58;44,02;944618,35;-4,31;0,08;46,88
+508;Karachi;Pakistan;South Asia;Média-baixa;24,9;67,08;18412759,46;-3,08;0,28;-10,16
+414;Lilongwe;Malawi;Sub-Saharan Africa;Baixa;-13,97;33,78;833152,09;-2,86;0,13;78,2
+513;Hyderabad;Pakistan;South Asia;Média-baixa;25,39;68,36;2412557,37;-2,6;0,43;-0,25
+465;Sana'a;Yemen;Middle East & North Africa;Baixa;15,37;44,21;3208971,19;-2,57;0,05;4,36
+401;Khartoum;Sudan;Sub-Saharan Africa;Baixa;15,62;32,51;5435560,13;-2,56;0,44;-2,08
+354;Lubumbashi;Democratic Republic of the Congo;Sub-Saharan Africa;Baixa;-11,66;27,49;2009121,58;-2,55;0,15;103,49
+382;Beni;Democratic Republic of the Congo;Sub-Saharan Africa;Baixa;0,5;29,47;1649120,64;-2,45;0,17;98,87
+436;Nampula;Mozambique;Sub-Saharan Africa;Baixa;-15,12;39,26;573457,9;-2,4;0,18;14,61
+287;Yaoundé;Cameroon;Sub-Saharan Africa;Média-baixa;3,85;11,52;4363222,22;-2,37;0,17;94,37
+396;Mahagi;Democratic Republic of the Congo;Sub-Saharan Africa;Baixa;2,3;30,99;98865,57;-2,34;0,17;66,76
+175;Nouakchott;Mauritania;Sub-Saharan Africa;Média-baixa;18,08;-15,96;1209704,07;-2,15;0,29;-10,76
+89;Bucaramanga;Colombia;Latin America & Caribbean;Média-alta;7,09;-73,13;1058665,21;-2,15;0,19;173,68
+361;Kitwe;Zambia;Sub-Saharan Africa;Média-baixa;-12,81;28,22;572847,19;-1,9;0,16;84,73
+534;Ahmedabad;India;South Asia;Média-baixa;23,03;72,58;7426221,16;-1,87;0,39;-14,94
+80;Ibagué;Colombia;Latin America & Caribbean;Média-alta;4,44;-75,22;419751,88;-1,76;0,16;121,0
+558;Pune;India;South Asia;Média-baixa;18,57;73,85;6705532,38;-1,67;0,22;16,06
+889;Garut;Indonesia;East Asia & Pacific;Média-alta;-7,19;107,92;1384423,41;-1,66;0,16;136,91
+463;Rasht;Iran;Middle East & North Africa;Média-baixa;37,28;49,59;560155,13;-1,6;0,16;-17,49
+413;Mwanza;Tanzania;Sub-Saharan Africa;Média-baixa;-2,54;32,93;735732,07;-1,57;0,14;95,19
+390;Bunia;Democratic Republic of the Congo;Sub-Saharan Africa;Baixa;1,57;30,25;393273,16;-1,54;0,11;52,5
+331;Mbuji-Mayi;Democratic Republic of the Congo;Sub-Saharan Africa;Baixa;-6,12;23,6;3251964,03;-1,53;0,18;36,36
+421;Port Sudan;Sudan;Sub-Saharan Africa;Baixa;19,61;37,21;324309,71;-1,51;0,58;-4,63
+146;Ceilândia;Brazil;Latin America & Caribbean;Média-alta;-15,84;-48,07;1280019,23;-1,5;0,23;133,17
+540;Vadodara;India;South Asia;Média-baixa;22,31;73,17;2258952,19;-1,41;0,37;-18,5
+568;Kolhapur;India;South Asia;Média-baixa;16,69;74,24;806694,61;-1,4;0,22;44,99
+359;Lusaka;Zambia;Sub-Saharan Africa;Média-baixa;-15,4;28,3;2846771,69;-1,27;0,21;56,07
+8;Mexicali;Mexico;Latin America & Caribbean;Média-alta;32,63;-115,45;758677,21;-1,25;0,43;-6,98
+332;Kebkabiya;Sudan;Sub-Saharan Africa;Baixa;13,65;24,09;450934,88;-1,23;0,25;-5,49

@@ -1,0 +1,9 @@
+﻿faixa;Modelo;malaria_days;arbovirus_days;indice_calor;pr90pctl_days
+Baixa;M2 – Renda + clima + interação;0,354;0,165;-0,352;-0,404
+Média-baixa;M2 – Renda + clima + interação;0,541;0,201;-0,247;-0,124
+Média-alta;M2 – Renda + clima + interação;0,155;0,371;-0,16;-0,037
+Alta;M2 – Renda + clima + interação;0,03;0,227;-0,111;0,152
+Baixa;M3 – Interação com sinais restritos;0,294;0,0;-0,284;-0,389
+Média-baixa;M3 – Interação com sinais restritos;0,381;0,0;-0,196;-0,138
+Média-alta;M3 – Interação com sinais restritos;0,081;0,0;-0,123;-0,077
+Alta;M3 – Interação com sinais restritos;0,007;0,0;-0,081;0,0

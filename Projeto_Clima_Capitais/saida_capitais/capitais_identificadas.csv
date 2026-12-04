@@ -1,0 +1,141 @@
+country,capital_esperada,loc_id,city,lat,lon,origem,cidades_no_pais
+Afghanistan,Kabul,506.0,Kabul,34.52321883,69.15660097,capital,3
+Albania,Tirana,317.0,Tirana,41.34426373,19.79836162,capital,1
+Algeria,Algiers,225.0,Algiers,36.72933862,3.131149093,capital,4
+Angola,Luanda,298.0,Luanda,-8.901886424,13.3028378,capital,4
+Argentina,Buenos Aires,138.0,Buenos Aires,-34.65058344,-58.53886524,capital,8
+Armenia,Yerevan,430.0,Yerevan,40.17246613,44.49860052,capital,1
+Australia,Canberra,,,,,fora: capital não está na base,5
+Austria,Vienna,294.0,Vienna,48.19840819,16.38397587,capital,1
+Azerbaijan,Baku,458.0,Baku,40.42025654,49.87263748,capital,1
+Bahrain,Manama,480.0,Manama,26.18209917,50.56725879,capital,1
+Bangladesh,Dhaka,724.0,Dhaka,23.80705214,90.40166345,capital,19
+Belarus,Minsk,323.0,Minsk,53.89104161,27.57441764,capital,1
+Belgium,Brussels,230.0,Brussels,50.84995677,4.370280821,capital,2
+Benin,Porto-Novo|Cotonou,226.0,Porto-Novo,6.508633755,2.62505273,capital,2
+Bolivia,La Paz|Sucre,,,,,fora: capital não está na base,3
+Brazil,Brasilia,,,,,fora: capital não está na base,32
+Bulgaria,Sofia,320.0,Sofia,42.68535839,23.32534196,capital,1
+Burkina Faso,Ouagadougou,205.0,Ouagadougou,12.36231877,-1.528282384,capital,2
+Burundi,Gitega|Bujumbura,379.0,Bujumbura,-3.374242753,29.36607135,capital (nome/sede alternativa),1
+Cambodia,Phnom Penh,827.0,Phnom Penh,11.55630663,104.8938437,capital,1
+Cameroon,Yaounde,287.0,Yaoundé,3.852442559,11.52221064,capital,5
+Canada,Ottawa,126.0,Ottawa,45.41781152,-75.69404691,capital,8
+Central African Republic,Bangui,319.0,Bangui,4.38866078,18.54393061,capital,1
+Chad,N'Djamena|Ndjamena,306.0,N'Djamena,12.11793261,15.05728294,capital,1
+Chile,Santiago,118.0,Santiago,-33.47750516,-70.65601838,capital,3
+China,Beijing,763.0,Beijing,39.89899941,116.3498742,capital,158
+Colombia,Bogota,83.0,Bogotá,4.650884533,-74.12380412,capital,9
+Costa Rica,San Jose,57.0,San José,9.951750245,-84.11429303,capital,1
+Croatia,Zagreb,296.0,Zagreb,45.80148941,15.98818068,capital,1
+Cuba,Havana,68.0,Havana,23.07138617,-82.35165595,capital,1
+Czech Republic,Prague,285.0,Prague,50.07205213,14.4535896,capital,1
+Côte d'Ivoire,Yamoussoukro|Abidjan,194.0,Abidjan,5.349563262,-4.002695996,capital (nome/sede alternativa),2
+Democratic Republic of the Congo,Kinshasa,309.0,Kinshasa,-4.396631352,15.31920759,capital,11
+Denmark,Copenhagen,273.0,Copenhagen,55.68060577,12.46953043,capital,1
+Dominican Republic,Santo Domingo,101.0,Santo Domingo,18.49480958,-69.90131384,capital,2
+Ecuador,Quito,67.0,Quito,-0.219360764,-78.49159445,capital,2
+Egypt,Cairo,367.0,Cairo,30.05929287,31.26071834,capital,17
+El Salvador,San Salvador,49.0,San Salvador,13.72425382,-89.18557142,capital,1
+Eritrea,Asmara,432.0,Asmara,15.32867181,38.91976486,capital,2
+Ethiopia,Addis Ababa,435.0,Addis Ababa,8.992593826,38.75908952,capital,1
+Finland,Helsinki,313.0,Helsinki,60.22358683,24.93691625,capital,1
+France,Paris,219.0,Paris,48.83990462,2.322010194,capital,7
+Gabon,Libreville,278.0,Libreville,0.39260525,9.46405581,capital,1
+Gambia,Banjul,,,,,fora: capital não está na base,1
+Georgia,Tbilisi,428.0,Tbilisi,41.71201949,44.82634197,capital,1
+Germany,Berlin,281.0,Berlin,52.50695177,13.40979396,capital,12
+Ghana,Accra,214.0,Accra,5.621085071,-0.215586875,capital,3
+Greece,Athens,324.0,Athens,37.9999031,23.74268788,capital,2
+Guatemala,Guatemala City|Guatemala,47.0,Guatemala City,14.59927134,-90.54739573,capital,1
+Guinea,Conakry,177.0,Conakry,9.66815615,-13.5461834,capital,1
+Guinea-Bissau,,,,,,fora: país sem capital na lista,1
+Haiti,Port-au-Prince,95.0,Port-au-Prince,18.55650513,-72.29580022,capital,1
+Honduras,Tegucigalpa,54.0,Tegucigalpa,14.07275283,-87.20403689,capital,2
+Hungary,Budapest,307.0,Budapest,47.48300634,19.10974193,capital,1
+India,New Delhi|Delhi,551.0,Delhi,28.62877443,77.20326172,capital (nome/sede alternativa),189
+Indonesia,Jakarta,873.0,Jakarta,-6.380746725,106.852957,capital,36
+Iran,Tehran,473.0,Tehran,35.69846215,51.22769995,capital,15
+Iraq,Baghdad,445.0,Baghdad,33.3214056,44.38012986,capital,14
+Ireland,Dublin,191.0,Dublin,53.32733117,-6.261728188,capital,1
+Israel,Jerusalem,403.0,Jerusalem,31.79984039,35.19587095,capital,2
+Italy,Rome,284.0,Rome,41.89715399,12.53231298,capital,6
+Jamaica,Kingston,82.0,Kingston,17.99722913,-76.84702145,capital,1
+Japan,Tokyo,986.0,Tokyo,35.68148131,139.649416,capital,16
+Jordan,Amman,406.0,Amman,31.97680056,35.9471688,capital,2
+Kazakhstan,Astana|Nur-Sultan,491.0,Nur-Sultan,51.16382592,71.444687,capital (nome/sede alternativa),3
+Kenya,Nairobi,425.0,Nairobi,-1.26326509,36.82441076,capital,2
+Kuwait,Kuwait City|Kuwait,470.0,Kuwait City,29.25631694,48.00970147,capital,1
+Kyrgyzstan,Bishkek,507.0,Bishkek,42.87735429,74.59108255,capital,1
+Latvia,Riga,315.0,Riga,56.96254221,24.12365616,capital,1
+Lebanon,Beirut,402.0,Beirut,33.91206711,35.57206528,capital,1
+Liberia,Monrovia,179.0,Monrovia,6.321899475,-10.73716661,capital,1
+Libya,Tripoli,288.0,Tripoli,32.84313985,13.19896245,capital,1
+Madagascar,Antananarivo,476.0,Antananarivo,-18.89829912,47.52444422,capital,1
+Malawi,Lilongwe,414.0,Lilongwe,-13.96698973,33.77998146,capital,1
+Malaysia,Kuala Lumpur,800.0,Kuala Lumpur,3.074778818,101.6268783,capital,5
+Mali,Bamako,182.0,Bamako,12.62064018,-7.979711566,capital,1
+Mauritania,Nouakchott,175.0,Nouakchott,18.08009439,-15.96348319,capital,1
+Mauritius,,,,,,fora: país sem capital na lista,1
+Mexico,Mexico City,29.0,Mexico City,19.45159047,-99.10560261,capital,31
+Mongolia,Ulaanbaatar|Ulan Bator,710.0,Ulaanbaatar,47.91950419,106.8729635,capital,1
+Morocco,Rabat,186.0,Rabat,33.99724764,-6.827786032,capital,8
+Mozambique,Maputo,393.0,Maputo,-25.87517019,32.55427612,capital,2
+Myanmar,Naypyidaw|Nay Pyi Taw|Yangon,744.0,Yangon,16.86997966,96.148838,capital (nome/sede alternativa),2
+Nepal,Kathmandu,679.0,Kathmandu,27.69363635,85.33790729,capital,2
+Netherlands,Amsterdam,233.0,Amsterdam,52.35571208,4.850577718,capital,2
+New Zealand,Wellington,,,,,fora: capital não está na base,1
+Nicaragua,Managua,56.0,Managua,12.1263904,-86.26087379,capital,1
+Niger,Niamey,221.0,Niamey,13.52344281,2.111580725,capital,3
+Nigeria,Abuja,264.0,Abuja,9.061898911,7.433495189,capital,26
+North Korea,Pyongyang,892.0,Pyongyang,39.0309475,125.7383919,capital,3
+Norway,Oslo,256.0,Oslo,59.90823209,10.74324845,capital,1
+Pakistan,Islamabad,,,,,fora: capital não está na base,16
+Palestine,Ramallah|Gaza,397.0,Gaza,31.4097802,34.37342834,capital (nome/sede alternativa),1
+Panama,Panama City|Panama,65.0,Panama City,9.055191466,-79.49208566,capital,1
+Paraguay,Asuncion,136.0,Asuncion,-25.31734204,-57.53865811,capital,2
+Peru,Lima,73.0,Lima,-12.02606763,-77.01529684,capital,4
+Philippines,Manila,,,,,fora: capital não está na base,7
+Poland,Warsaw,311.0,Warsaw,52.22529923,20.99571251,capital,7
+Portugal,Lisbon,181.0,Lisbon,38.74193979,-9.22688201,capital,2
+Puerto Rico,San Juan,115.0,San Juan,18.39900166,-66.09206767,capital,1
+Qatar,Doha,482.0,Doha,25.28137914,51.46691629,capital,1
+Republic of Congo,Brazzaville,310.0,Brazzaville,-4.23483437,15.27140126,capital,2
+Romania,Bucharest,326.0,Bucharest,44.43524697,26.10496247,capital,1
+Russia,Moscow,347.0,Moscow,55.73855188,37.64862463,capital,25
+Rwanda,Kigali,387.0,Kigali,-1.947299401,30.089277,capital,1
+Saudi Arabia,Riyadh,469.0,Riyadh,24.68844112,46.73541853,capital,7
+Senegal,Dakar,172.0,Dakar,14.74292116,-17.3794757,capital,2
+Serbia,Belgrade,316.0,Belgrade,44.79759373,20.45656039,capital,1
+Sierra Leone,Freetown,178.0,Freetown,8.471546576,-13.19424047,capital,1
+Singapore,Singapore,832.0,Singapore,1.391134069,103.8850508,capital,1
+Somalia,Mogadishu,475.0,Mogadishu,2.05254057,45.33159728,capital,2
+South Africa,Pretoria|Cape Town|Johannesburg,349.0,Pretoria,-25.74294845,28.23791091,capital,7
+South Korea,Seoul,921.0,Seoul,37.47555477,126.9243735,capital,9
+South Sudan,Juba,,,,,fora: capital não está na base,1
+Spain,Madrid,196.0,Madrid,40.40404665,-3.708166287,capital,7
+Sri Lanka,Sri Jayawardenepura Kotte|Colombo,681.0,Colombo,6.929655209,79.94323377,capital (nome/sede alternativa),2
+Sudan,Khartoum,401.0,Khartoum,15.61807611,32.51218853,capital,10
+Sweden,Stockholm,289.0,Stockholm,59.33157275,18.00055029,capital,1
+Switzerland,Bern,,,,,fora: capital não está na base,1
+Syria,Damascus,405.0,Damascus,33.50072543,36.31323124,capital,3
+Taiwan,Taipei,,,,,fora: capital não está na base,5
+Tajikistan,Dushanbe,501.0,Dushanbe,38.54277227,68.77693072,capital,1
+Tanzania,Dodoma|Dar es Salaam,440.0,Dar es Salaam,-6.821677074,39.20098391,capital (nome/sede alternativa),4
+Thailand,Bangkok,765.0,Bangkok,13.7668898,100.5437099,capital,1
+Togo,Lome,218.0,Lomé,6.19074824,1.224744124,capital,1
+Tunisia,Tunis,275.0,Tunis,36.82336488,10.20061538,capital,2
+Turkey,Ankara,360.0,Ankara,39.95213112,32.84670683,capital,16
+Turkmenistan,Ashgabat,484.0,Ashgabat,37.93541694,58.39178673,capital,1
+Uganda,Kampala,411.0,Kampala,0.327337239,32.58416672,capital,1
+Ukraine,Kyiv|Kiev,329.0,Kyiv,50.44105299,30.52241148,capital,8
+United Arab Emirates,Abu Dhabi,485.0,Abu Dhabi,24.42015132,54.43606686,capital,3
+United Kingdom,London,216.0,London,51.49357981,-0.129891877,capital,10
+United States,"Washington|Washington, D.C.",107.0,Washington D.C.,38.9228404,-77.14196317,capital,48
+Uruguay,Montevideo,141.0,Montevideo,-34.85897695,-56.17204343,capital,1
+Uzbekistan,Tashkent,498.0,Tashkent,41.2698132,69.25583856,capital,4
+Venezuela,Caracas,108.0,Caracas,10.46744645,-66.8907862,capital,8
+Vietnam,Hanoi|Ha Noi,799.0,Hà Noi,21.03718905,105.8578878,capital,7
+Yemen,Sanaa|Sana'a,465.0,Sana'a,15.36848199,44.20505061,capital,3
+Zambia,Lusaka,359.0,Lusaka,-15.40247343,28.29973984,capital,2
+Zimbabwe,Harare,386.0,Harare,-17.83564824,31.03669143,capital,2

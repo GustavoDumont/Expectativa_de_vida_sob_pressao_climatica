@@ -1,0 +1,15 @@
+﻿;correlação histórico × +1,5 °C;mediana |+1,5 °C − histórico|;decisão
+CDD21;0,999;39,704;manter
+Tmax35_days;0,998;0,861;manter
+Tmax40_days;0,994;0,0;manter
+Tmax95pctl_days;0,929;3,625;manter
+Tmax_highest;0,998;0,204;manter
+Twb31_days;-0,463;199,296;remover (inconsistente)
+arbovirus_days;0,993;2,503;manter
+drought_days;0,966;8,748;manter
+heatwave_count;0,87;0,418;manter
+heatwave_duration;0,926;1,293;manter
+landsliderisk_days;0,304;16,625;remover (inconsistente)
+malaria_days;0,997;2,884;manter
+pr90pctl_days;0,977;0,96;manter
+pr_highest;0,981;1,403;manter

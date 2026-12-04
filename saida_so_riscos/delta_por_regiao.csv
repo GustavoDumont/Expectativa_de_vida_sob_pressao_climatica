@@ -1,0 +1,145 @@
+﻿Recorte;Versão;Região;Cenário;Δ médio;IC 5%;IC 95%;Significativo?
+País;V1 – Só riscos;East Asia & Pacific;1.5C;-1,61;-1,94;0,18;não (cruza zero)
+País;V1 – Só riscos;Europe & Central Asia;1.5C;-0,11;-1,04;0,36;não (cruza zero)
+País;V1 – Só riscos;Latin America & Caribbean;1.5C;-0,97;-1,4;0,71;não (cruza zero)
+País;V1 – Só riscos;Middle East & North Africa;1.5C;-0,81;-1,52;-0,07;sim
+País;V1 – Só riscos;North America;1.5C;-0,31;-0,94;0,96;não (cruza zero)
+País;V1 – Só riscos;South Asia;1.5C;0,34;-1,3;2,44;não (cruza zero)
+País;V1 – Só riscos;Sub-Saharan Africa;1.5C;1,62;0,8;2,53;sim
+País;V1 – Só riscos;Todas;1.5C;0,0;-0,33;0,61;não (cruza zero)
+País;V1 – Só riscos;East Asia & Pacific;2.0C;-3,17;-3,44;0,57;não (cruza zero)
+País;V1 – Só riscos;Europe & Central Asia;2.0C;-0,14;-1,86;0,38;não (cruza zero)
+País;V1 – Só riscos;Latin America & Caribbean;2.0C;-1,8;-2,6;0,66;não (cruza zero)
+País;V1 – Só riscos;Middle East & North Africa;2.0C;-1,09;-2,51;-0,49;sim
+País;V1 – Só riscos;North America;2.0C;-0,38;-2,36;0,79;não (cruza zero)
+País;V1 – Só riscos;South Asia;2.0C;0,6;-0,83;3,91;não (cruza zero)
+País;V1 – Só riscos;Sub-Saharan Africa;2.0C;2,83;1,03;4,61;sim
+País;V1 – Só riscos;Todas;2.0C;0,01;-0,62;1,18;não (cruza zero)
+País;V1 – Só riscos;East Asia & Pacific;3.0C;-1,66;-2,54;2,74;não (cruza zero)
+País;V1 – Só riscos;Europe & Central Asia;3.0C;-1,11;-3,82;-0,1;sim
+País;V1 – Só riscos;Latin America & Caribbean;3.0C;-1,19;-2,69;1,74;não (cruza zero)
+País;V1 – Só riscos;Middle East & North Africa;3.0C;-1,21;-2,85;-0,31;sim
+País;V1 – Só riscos;North America;3.0C;-0,13;-3,54;1,34;não (cruza zero)
+País;V1 – Só riscos;South Asia;3.0C;1,09;-1,23;5,05;não (cruza zero)
+País;V1 – Só riscos;Sub-Saharan Africa;3.0C;3,49;0,98;5,74;sim
+País;V1 – Só riscos;Todas;3.0C;0,21;-0,89;1,7;não (cruza zero)
+País;V2 – Riscos + renda;East Asia & Pacific;1.5C;0,02;-0,38;0,54;não (cruza zero)
+País;V2 – Riscos + renda;Europe & Central Asia;1.5C;0,1;-0,13;0,41;não (cruza zero)
+País;V2 – Riscos + renda;Latin America & Caribbean;1.5C;0,41;-0,02;1,07;não (cruza zero)
+País;V2 – Riscos + renda;Middle East & North Africa;1.5C;0,59;0,03;1,23;sim
+País;V2 – Riscos + renda;North America;1.5C;-0,09;-0,19;0,07;não (cruza zero)
+País;V2 – Riscos + renda;South Asia;1.5C;0,36;-0,12;0,93;não (cruza zero)
+País;V2 – Riscos + renda;Sub-Saharan Africa;1.5C;0,31;-0,07;0,85;não (cruza zero)
+País;V2 – Riscos + renda;Todas;1.5C;0,27;-0,1;0,79;não (cruza zero)
+País;V2 – Riscos + renda;East Asia & Pacific;2.0C;0,55;-0,33;1,68;não (cruza zero)
+País;V2 – Riscos + renda;Europe & Central Asia;2.0C;0,22;-0,25;0,87;não (cruza zero)
+País;V2 – Riscos + renda;Latin America & Caribbean;2.0C;1,21;0,06;2,87;sim
+País;V2 – Riscos + renda;Middle East & North Africa;2.0C;1,1;0,23;1,96;sim
+País;V2 – Riscos + renda;North America;2.0C;0,1;-0,28;0,61;não (cruza zero)
+País;V2 – Riscos + renda;South Asia;2.0C;1,02;0,15;2,11;sim
+País;V2 – Riscos + renda;Sub-Saharan Africa;2.0C;0,79;-0,25;2,16;não (cruza zero)
+País;V2 – Riscos + renda;Todas;2.0C;0,72;-0,13;1,83;não (cruza zero)
+País;V2 – Riscos + renda;East Asia & Pacific;3.0C;2,06;0,27;4,54;sim
+País;V2 – Riscos + renda;Europe & Central Asia;3.0C;0,71;-0,03;1,57;não (cruza zero)
+País;V2 – Riscos + renda;Latin America & Caribbean;3.0C;2,76;0,52;5,78;sim
+País;V2 – Riscos + renda;Middle East & North Africa;3.0C;1,32;-0,28;3,01;não (cruza zero)
+País;V2 – Riscos + renda;North America;3.0C;0,86;-0,19;2,34;não (cruza zero)
+País;V2 – Riscos + renda;South Asia;3.0C;1,91;0,02;4,36;sim
+País;V2 – Riscos + renda;Sub-Saharan Africa;3.0C;2,28;0,08;5,24;sim
+País;V2 – Riscos + renda;Todas;3.0C;1,75;0,08;3,9;sim
+Capitais;V1 – Só riscos;East Asia & Pacific;1.5C;-2,21;-3,69;0,1;não (cruza zero)
+Capitais;V1 – Só riscos;Europe & Central Asia;1.5C;-0,24;-1,05;0,55;não (cruza zero)
+Capitais;V1 – Só riscos;Latin America & Caribbean;1.5C;-1,64;-2,38;0,04;não (cruza zero)
+Capitais;V1 – Só riscos;Middle East & North Africa;1.5C;-0,53;-1,5;0,72;não (cruza zero)
+Capitais;V1 – Só riscos;North America;1.5C;-0,45;-1,72;0,28;não (cruza zero)
+Capitais;V1 – Só riscos;South Asia;1.5C;0,8;-1,23;2,31;não (cruza zero)
+Capitais;V1 – Só riscos;Sub-Saharan Africa;1.5C;1,66;-0,28;2,57;não (cruza zero)
+Capitais;V1 – Só riscos;Todas;1.5C;-0,1;-1,09;0,66;não (cruza zero)
+Capitais;V1 – Só riscos;East Asia & Pacific;2.0C;-3,18;-5,32;0,72;não (cruza zero)
+Capitais;V1 – Só riscos;Europe & Central Asia;2.0C;-0,32;-1,39;0,82;não (cruza zero)
+Capitais;V1 – Só riscos;Latin America & Caribbean;2.0C;-2,44;-3,9;0,26;não (cruza zero)
+Capitais;V1 – Só riscos;Middle East & North Africa;2.0C;-0,72;-1,85;0,87;não (cruza zero)
+Capitais;V1 – Só riscos;North America;2.0C;-0,62;-1,17;0,5;não (cruza zero)
+Capitais;V1 – Só riscos;South Asia;2.0C;1,03;-2,17;3,21;não (cruza zero)
+Capitais;V1 – Só riscos;Sub-Saharan Africa;2.0C;2,56;-0,8;4,02;não (cruza zero)
+Capitais;V1 – Só riscos;Todas;2.0C;-0,1;-2,01;1,2;não (cruza zero)
+Capitais;V1 – Só riscos;East Asia & Pacific;3.0C;-2,21;-5,1;2,15;não (cruza zero)
+Capitais;V1 – Só riscos;Europe & Central Asia;3.0C;-1,08;-3,05;0,33;não (cruza zero)
+Capitais;V1 – Só riscos;Latin America & Caribbean;3.0C;-2,24;-4,51;-0,0;não (cruza zero)
+Capitais;V1 – Só riscos;Middle East & North Africa;3.0C;-0,67;-1,92;0,88;não (cruza zero)
+Capitais;V1 – Só riscos;North America;3.0C;-1,78;-4,44;0,64;não (cruza zero)
+Capitais;V1 – Só riscos;South Asia;3.0C;2,14;-0,84;4,29;não (cruza zero)
+Capitais;V1 – Só riscos;Sub-Saharan Africa;3.0C;2,82;-1,76;4,53;não (cruza zero)
+Capitais;V1 – Só riscos;Todas;3.0C;-0,08;-2,51;1,32;não (cruza zero)
+Capitais;V2 – Riscos + renda;East Asia & Pacific;1.5C;0,09;-0,3;0,7;não (cruza zero)
+Capitais;V2 – Riscos + renda;Europe & Central Asia;1.5C;0,1;-0,11;0,46;não (cruza zero)
+Capitais;V2 – Riscos + renda;Latin America & Caribbean;1.5C;0,21;-0,1;0,68;não (cruza zero)
+Capitais;V2 – Riscos + renda;Middle East & North Africa;1.5C;0,44;-0,06;1,33;não (cruza zero)
+Capitais;V2 – Riscos + renda;North America;1.5C;-0,65;-1,09;-0,32;sim
+Capitais;V2 – Riscos + renda;South Asia;1.5C;0,41;-0,1;0,99;não (cruza zero)
+Capitais;V2 – Riscos + renda;Sub-Saharan Africa;1.5C;0,27;-0,08;0,79;não (cruza zero)
+Capitais;V2 – Riscos + renda;Todas;1.5C;0,21;-0,1;0,72;não (cruza zero)
+Capitais;V2 – Riscos + renda;East Asia & Pacific;2.0C;0,57;-0,28;1,9;não (cruza zero)
+Capitais;V2 – Riscos + renda;Europe & Central Asia;2.0C;0,22;-0,21;0,98;não (cruza zero)
+Capitais;V2 – Riscos + renda;Latin America & Caribbean;2.0C;0,78;-0,15;2,27;não (cruza zero)
+Capitais;V2 – Riscos + renda;Middle East & North Africa;2.0C;0,86;0,1;2,08;sim
+Capitais;V2 – Riscos + renda;North America;2.0C;-0,09;-0,39;0,31;não (cruza zero)
+Capitais;V2 – Riscos + renda;South Asia;2.0C;1,19;0,14;2,53;sim
+Capitais;V2 – Riscos + renda;Sub-Saharan Africa;2.0C;0,69;-0,2;2,18;não (cruza zero)
+Capitais;V2 – Riscos + renda;Todas;2.0C;0,59;-0,1;1,72;não (cruza zero)
+Capitais;V2 – Riscos + renda;East Asia & Pacific;3.0C;2,36;0,42;5,21;sim
+Capitais;V2 – Riscos + renda;Europe & Central Asia;3.0C;0,58;-0,13;1,66;não (cruza zero)
+Capitais;V2 – Riscos + renda;Latin America & Caribbean;3.0C;2,09;0,21;4,82;sim
+Capitais;V2 – Riscos + renda;Middle East & North Africa;3.0C;1,03;-0,12;3,07;não (cruza zero)
+Capitais;V2 – Riscos + renda;North America;3.0C;0,93;0,09;2,24;sim
+Capitais;V2 – Riscos + renda;South Asia;3.0C;2,24;0,25;4,76;sim
+Capitais;V2 – Riscos + renda;Sub-Saharan Africa;3.0C;2,04;0,06;5,04;sim
+Capitais;V2 – Riscos + renda;Todas;3.0C;1,52;0,06;3,68;sim
+Cidades;V1 – Só riscos;East Asia & Pacific;1.5C;0,07;-0,17;1,06;não (cruza zero)
+Cidades;V1 – Só riscos;Europe & Central Asia;1.5C;0,05;-0,39;0,41;não (cruza zero)
+Cidades;V1 – Só riscos;Latin America & Caribbean;1.5C;-0,13;-0,48;0,37;não (cruza zero)
+Cidades;V1 – Só riscos;Middle East & North Africa;1.5C;0,24;-0,14;0,81;não (cruza zero)
+Cidades;V1 – Só riscos;North America;1.5C;-0,19;-0,58;0,36;não (cruza zero)
+Cidades;V1 – Só riscos;South Asia;1.5C;0,18;-0,07;0,43;não (cruza zero)
+Cidades;V1 – Só riscos;Sub-Saharan Africa;1.5C;1,75;0,89;2,05;sim
+Cidades;V1 – Só riscos;Todas;1.5C;0,26;0,09;0,59;sim
+Cidades;V1 – Só riscos;East Asia & Pacific;2.0C;-0,35;-1,01;0,88;não (cruza zero)
+Cidades;V1 – Só riscos;Europe & Central Asia;2.0C;0,13;-0,73;0,77;não (cruza zero)
+Cidades;V1 – Só riscos;Latin America & Caribbean;2.0C;-0,04;-0,37;0,63;não (cruza zero)
+Cidades;V1 – Só riscos;Middle East & North Africa;2.0C;0,24;-0,62;0,7;não (cruza zero)
+Cidades;V1 – Só riscos;North America;2.0C;-0,1;-0,8;0,81;não (cruza zero)
+Cidades;V1 – Só riscos;South Asia;2.0C;0,46;0,04;1,17;sim
+Cidades;V1 – Só riscos;Sub-Saharan Africa;2.0C;3,49;1,97;4,16;sim
+Cidades;V1 – Só riscos;Todas;2.0C;0,45;0,06;1,07;sim
+Cidades;V1 – Só riscos;East Asia & Pacific;3.0C;-0,2;-0,93;1,27;não (cruza zero)
+Cidades;V1 – Só riscos;Europe & Central Asia;3.0C;-0,32;-2,03;0,57;não (cruza zero)
+Cidades;V1 – Só riscos;Latin America & Caribbean;3.0C;-0,41;-0,87;0,78;não (cruza zero)
+Cidades;V1 – Só riscos;Middle East & North Africa;3.0C;0,2;-0,56;1,0;não (cruza zero)
+Cidades;V1 – Só riscos;North America;3.0C;-0,31;-1,63;0,9;não (cruza zero)
+Cidades;V1 – Só riscos;South Asia;3.0C;1,8;0,57;3,83;sim
+Cidades;V1 – Só riscos;Sub-Saharan Africa;3.0C;4,74;2,43;6,09;sim
+Cidades;V1 – Só riscos;Todas;3.0C;0,82;0,03;2,02;sim
+Cidades;V2 – Riscos + renda;East Asia & Pacific;1.5C;0,52;0,33;0,93;sim
+Cidades;V2 – Riscos + renda;Europe & Central Asia;1.5C;0,22;0,11;0,43;sim
+Cidades;V2 – Riscos + renda;Latin America & Caribbean;1.5C;0,45;0,28;0,81;sim
+Cidades;V2 – Riscos + renda;Middle East & North Africa;1.5C;0,4;0,22;0,72;sim
+Cidades;V2 – Riscos + renda;North America;1.5C;-0,19;-0,24;0,02;não (cruza zero)
+Cidades;V2 – Riscos + renda;South Asia;1.5C;0,08;-0,02;0,35;não (cruza zero)
+Cidades;V2 – Riscos + renda;Sub-Saharan Africa;1.5C;0,12;0,04;0,32;sim
+Cidades;V2 – Riscos + renda;Todas;1.5C;0,27;0,15;0,57;sim
+Cidades;V2 – Riscos + renda;East Asia & Pacific;2.0C;0,95;0,58;1,66;sim
+Cidades;V2 – Riscos + renda;Europe & Central Asia;2.0C;0,26;0,08;0,67;sim
+Cidades;V2 – Riscos + renda;Latin America & Caribbean;2.0C;1,07;0,72;1,68;sim
+Cidades;V2 – Riscos + renda;Middle East & North Africa;2.0C;0,79;0,44;1,27;sim
+Cidades;V2 – Riscos + renda;North America;2.0C;0,33;0,2;0,64;sim
+Cidades;V2 – Riscos + renda;South Asia;2.0C;0,31;0,14;0,67;sim
+Cidades;V2 – Riscos + renda;Sub-Saharan Africa;2.0C;0,69;0,41;1,25;sim
+Cidades;V2 – Riscos + renda;Todas;2.0C;0,64;0,41;1,16;sim
+Cidades;V2 – Riscos + renda;East Asia & Pacific;3.0C;2,05;1,34;3,29;sim
+Cidades;V2 – Riscos + renda;Europe & Central Asia;3.0C;0,86;0,52;1,38;sim
+Cidades;V2 – Riscos + renda;Latin America & Caribbean;3.0C;2,46;1,65;3,79;sim
+Cidades;V2 – Riscos + renda;Middle East & North Africa;3.0C;1,42;0,8;2,39;sim
+Cidades;V2 – Riscos + renda;North America;3.0C;0,98;0,62;1,77;sim
+Cidades;V2 – Riscos + renda;South Asia;3.0C;0,91;0,49;1,76;sim
+Cidades;V2 – Riscos + renda;Sub-Saharan Africa;3.0C;2,1;1,35;3,27;sim
+Cidades;V2 – Riscos + renda;Todas;3.0C;1,56;1,02;2,57;sim

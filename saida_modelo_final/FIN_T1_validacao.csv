@@ -1,0 +1,37 @@
+﻿Recorte;Versão;Modelo;Variáveis climáticas;R²;R² desvio;MAE (anos);n
+País;V1 – Só riscos;Ridge livre (9 var.);9;-0,054;0,265;7,621;139
+País;V1 – Só riscos;RF livre (9 var.);9;0,333;0,113;6,332;139
+País;V1 – Só riscos;Ridge livre;6;0,041;0,15;7,712;139
+País;V1 – Só riscos;Ridge com sinais;6;0,049;0,139;7,721;139
+País;V1 – Só riscos;RF monotônico;6;0,231;0,134;6,83;139
+País;V1 – Só riscos;GB monotônico;6;0,221;0,183;6,633;139
+País;V2 – Riscos + renda;Ridge livre (9 var.);9;0,696;0,094;3,957;139
+País;V2 – Riscos + renda;RF livre (9 var.);9;0,71;0,072;3,818;139
+País;V2 – Riscos + renda;Ridge livre;6;0,692;0,104;3,923;139
+País;V2 – Riscos + renda;Ridge com sinais;6;0,696;0,096;3,836;139
+País;V2 – Riscos + renda;RF monotônico;6;0,708;0,101;3,799;139
+País;V2 – Riscos + renda;GB monotônico;6;0,694;0,104;3,94;139
+Capitais;V1 – Só riscos;Ridge livre (9 var.);9;-0,099;0,374;7,533;130
+Capitais;V1 – Só riscos;RF livre (9 var.);9;0,255;0,144;6,542;130
+Capitais;V1 – Só riscos;Ridge livre;6;-0,018;0,178;7,863;130
+Capitais;V1 – Só riscos;Ridge com sinais;6;-0,009;0,163;7,86;130
+Capitais;V1 – Só riscos;RF monotônico;6;0,18;0,146;6,924;130
+Capitais;V1 – Só riscos;GB monotônico;6;0,16;0,206;6,873;130
+Capitais;V2 – Riscos + renda;Ridge livre (9 var.);9;0,686;0,13;3,97;130
+Capitais;V2 – Riscos + renda;RF livre (9 var.);9;0,698;0,126;3,881;130
+Capitais;V2 – Riscos + renda;Ridge livre;6;0,683;0,127;3,98;130
+Capitais;V2 – Riscos + renda;Ridge com sinais;6;0,678;0,137;3,95;130
+Capitais;V2 – Riscos + renda;RF monotônico;6;0,693;0,145;3,809;130
+Capitais;V2 – Riscos + renda;GB monotônico;6;0,678;0,106;4,034;130
+Cidades;V1 – Só riscos;Ridge livre (9 var.);9;-0,06;0,269;5,985;991
+Cidades;V1 – Só riscos;RF livre (9 var.);9;0,075;0,273;5,435;991
+Cidades;V1 – Só riscos;Ridge livre;6;-0,066;0,231;5,919;991
+Cidades;V1 – Só riscos;Ridge com sinais;6;-0,024;0,267;5,678;991
+Cidades;V1 – Só riscos;RF monotônico;6;0,032;0,229;5,645;991
+Cidades;V1 – Só riscos;GB monotônico;6;-0,027;0,3;5,574;991
+Cidades;V2 – Riscos + renda;Ridge livre (9 var.);9;0,546;0,155;3,661;991
+Cidades;V2 – Riscos + renda;RF livre (9 var.);9;0,431;0,314;3,925;991
+Cidades;V2 – Riscos + renda;Ridge livre;6;0,533;0,159;3,684;991
+Cidades;V2 – Riscos + renda;Ridge com sinais;6;0,485;0,207;3,87;991
+Cidades;V2 – Riscos + renda;RF monotônico;6;0,447;0,288;3,893;991
+Cidades;V2 – Riscos + renda;GB monotônico;6;0,414;0,331;3,949;991

@@ -1,0 +1,11 @@
+﻿;Importância (anos);Coeficiente
+renda_High income;2,386;4,275
+renda_Low income;2,226;-4,522
+renda_Lower middle income;0,409;-1,716
+renda_Upper middle income;0,346;1,413
+pr90pctl_days;0,112;-1,07
+malaria_days;0,108;-0,758
+indice_calor;0,035;-0,442
+drought_days;0,0;0,0
+arbovirus_days;-0,002;0,0
+pr_highest;-0,005;0,0

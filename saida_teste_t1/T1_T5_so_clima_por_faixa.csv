@@ -1,0 +1,9 @@
+﻿Faixa de renda;Países;Modelo;R² (só clima);R² desvio;Exp. vida média;Exp. vida desvio
+Baixa;26;Ridge;-1,788;3,609;55,293;5,718
+Baixa;26;Random Forest;-0,742;1,246;55,293;5,718
+Média-baixa;39;Ridge;-0,598;1,153;63,394;7,206
+Média-baixa;39;Random Forest;-0,204;0,674;63,394;7,206
+Média-alta;35;Ridge;-3,153;6,298;70,896;3,97
+Média-alta;35;Random Forest;-0,518;0,684;70,896;3,97
+Alta;39;Ridge;-0,698;1,025;77,86;2,55
+Alta;39;Random Forest;-0,302;0,316;77,86;2,55

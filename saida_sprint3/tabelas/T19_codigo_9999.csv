@@ -1,0 +1,9 @@
+﻿hazard;indicator;scenario;linhas;cidades;paises
+drought_days;exceedanceprob;1.5C;1266;191;52
+drought_days;exceedanceprob;1995 - 2014;1251;191;51
+drought_days;exceedanceprob;2.0C;1284;203;50
+drought_days;exceedanceprob;3.0C;1272;195;49
+drought_days;expectedvalue;1.5C;422;191;52
+drought_days;expectedvalue;1995 - 2014;417;191;51
+drought_days;expectedvalue;2.0C;428;203;50
+drought_days;expectedvalue;3.0C;424;195;49

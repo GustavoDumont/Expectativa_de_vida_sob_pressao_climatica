@@ -1,0 +1,49 @@
+﻿Recorte;Versão;Região;Δ Ridge livre (9 var.);Δ mín. restritos;Δ máx. restritos;Restritos concordam?;Concordam e são confiáveis?;Referência e restritos têm o mesmo sinal?
+Capitais;V1 – Só riscos;East Asia & Pacific;6,42;-2,15;-0,69;sim – perda;não;não
+Capitais;V1 – Só riscos;Europe & Central Asia;1,49;-3,36;-0,96;sim – perda;sim;não
+Capitais;V1 – Só riscos;Latin America & Caribbean;5,58;-1,11;-0,87;sim – perda;sim;não
+Capitais;V1 – Só riscos;Middle East & North Africa;3,18;-1,51;-0,63;sim – perda;não;não
+Capitais;V1 – Só riscos;North America;2,3;-3,43;-0,76;sim – perda;sim;não
+Capitais;V1 – Só riscos;South Asia;5,86;-0,22;1,38;não;não;não
+Capitais;V1 – Só riscos;Sub-Saharan Africa;5,8;-1,06;-0,68;sim – perda;sim;não
+Capitais;V1 – Só riscos;Todas;4,29;-1,61;-0,96;sim – perda;sim;não
+Capitais;V2 – Riscos + renda;East Asia & Pacific;3,17;-1,45;-0,31;sim – perda;não;não
+Capitais;V2 – Riscos + renda;Europe & Central Asia;0,57;-1,19;-0,43;sim – perda;sim;não
+Capitais;V2 – Riscos + renda;Latin America & Caribbean;2,43;-0,46;-0,41;sim – perda;sim;não
+Capitais;V2 – Riscos + renda;Middle East & North Africa;0,9;-0,75;-0,14;sim – perda;não;não
+Capitais;V2 – Riscos + renda;North America;1,17;-2,06;-0,36;sim – perda;sim;não
+Capitais;V2 – Riscos + renda;South Asia;2,91;-0,05;1,24;não;não;não
+Capitais;V2 – Riscos + renda;Sub-Saharan Africa;2,74;-0,49;-0,25;sim – perda;não;não
+Capitais;V2 – Riscos + renda;Todas;1,77;-0,7;-0,4;sim – perda;sim;não
+Cidades;V1 – Só riscos;East Asia & Pacific;3,7;-1,37;-0,49;sim – perda;sim;não
+Cidades;V1 – Só riscos;Europe & Central Asia;0,94;-1,51;-0,75;sim – perda;sim;não
+Cidades;V1 – Só riscos;Latin America & Caribbean;4,36;-0,94;-0,64;sim – perda;sim;não
+Cidades;V1 – Só riscos;Middle East & North Africa;1,74;-1,15;-0,57;sim – perda;sim;não
+Cidades;V1 – Só riscos;North America;1,52;-1,39;-0,66;sim – perda;sim;não
+Cidades;V1 – Só riscos;South Asia;1,72;-0,71;-0,03;sim – perda;não;não
+Cidades;V1 – Só riscos;Sub-Saharan Africa;3,66;-0,84;-0,62;sim – perda;não;não
+Cidades;V1 – Só riscos;Todas;2,68;-0,97;-0,7;sim – perda;sim;não
+Cidades;V2 – Riscos + renda;East Asia & Pacific;1,81;-0,43;-0,17;sim – perda;não;não
+Cidades;V2 – Riscos + renda;Europe & Central Asia;0,78;-0,51;-0,17;sim – perda;sim;não
+Cidades;V2 – Riscos + renda;Latin America & Caribbean;2,19;-0,18;-0,14;sim – perda;sim;não
+Cidades;V2 – Riscos + renda;Middle East & North Africa;1,15;-0,72;-0,26;sim – perda;sim;não
+Cidades;V2 – Riscos + renda;North America;0,9;-0,69;-0,18;sim – perda;sim;não
+Cidades;V2 – Riscos + renda;South Asia;0,75;-0,19;-0,01;sim – perda;não;não
+Cidades;V2 – Riscos + renda;Sub-Saharan Africa;1,84;-0,24;0,05;não;não;não
+Cidades;V2 – Riscos + renda;Todas;1,33;-0,32;-0,19;sim – perda;sim;não
+País;V1 – Só riscos;East Asia & Pacific;5,04;-1,38;-0,69;sim – perda;não;não
+País;V1 – Só riscos;Europe & Central Asia;1,33;-4,16;-0,99;sim – perda;sim;não
+País;V1 – Só riscos;Latin America & Caribbean;6,32;-1,17;-0,72;sim – perda;não;não
+País;V1 – Só riscos;Middle East & North Africa;2,84;-1,64;-0,87;sim – perda;sim;não
+País;V1 – Só riscos;North America;2,04;-2,63;-1,14;sim – perda;sim;não
+País;V1 – Só riscos;South Asia;5,07;-0,61;0,15;não;não;não
+País;V1 – Só riscos;Sub-Saharan Africa;5,79;-1,4;-0,82;sim – perda;não;não
+País;V1 – Só riscos;Todas;4,09;-1,8;-1,03;sim – perda;sim;não
+País;V2 – Riscos + renda;East Asia & Pacific;2,4;-0,61;-0,28;sim – perda;não;não
+País;V2 – Riscos + renda;Europe & Central Asia;0,83;-1,21;-0,38;sim – perda;sim;não
+País;V2 – Riscos + renda;Latin America & Caribbean;3,15;-0,27;0,07;não;não;não
+País;V2 – Riscos + renda;Middle East & North Africa;1,6;-1,06;-0,31;sim – perda;sim;não
+País;V2 – Riscos + renda;North America;1,04;-1,16;-0,47;sim – perda;sim;não
+País;V2 – Riscos + renda;South Asia;2,25;-0,22;0,2;não;não;não
+País;V2 – Riscos + renda;Sub-Saharan Africa;2,63;-0,42;-0,23;sim – perda;não;não
+País;V2 – Riscos + renda;Todas;2,13;-0,55;-0,39;sim – perda;sim;não

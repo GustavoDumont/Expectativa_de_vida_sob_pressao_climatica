@@ -1,0 +1,145 @@
+﻿Recorte;Versão;Algoritmo;Região;Cenário;Δ médio;IC 5%;IC 95%;Significativo?
+País;Melhor ajuste;Ridge;East Asia & Pacific;1.5C;-0,03;-0,47;0,48;não (cruza zero)
+País;Melhor ajuste;Ridge;Europe & Central Asia;1.5C;0,08;-0,15;0,38;não (cruza zero)
+País;Melhor ajuste;Ridge;Latin America & Caribbean;1.5C;0,34;-0,11;0,99;não (cruza zero)
+País;Melhor ajuste;Ridge;Middle East & North Africa;1.5C;0,53;-0,05;1,1;não (cruza zero)
+País;Melhor ajuste;Ridge;North America;1.5C;-0,09;-0,18;0,05;não (cruza zero)
+País;Melhor ajuste;Ridge;South Asia;1.5C;0,29;-0,19;0,86;não (cruza zero)
+País;Melhor ajuste;Ridge;Sub-Saharan Africa;1.5C;0,27;-0,07;0,76;não (cruza zero)
+País;Melhor ajuste;Ridge;Todas;1.5C;0,23;-0,14;0,69;não (cruza zero)
+País;Melhor ajuste;Ridge;East Asia & Pacific;2.0C;0,43;-0,44;1,46;não (cruza zero)
+País;Melhor ajuste;Ridge;Europe & Central Asia;2.0C;0,18;-0,29;0,79;não (cruza zero)
+País;Melhor ajuste;Ridge;Latin America & Caribbean;2.0C;1,04;-0,03;2,49;não (cruza zero)
+País;Melhor ajuste;Ridge;Middle East & North Africa;2.0C;1,0;0,08;1,76;sim
+País;Melhor ajuste;Ridge;North America;2.0C;0,06;-0,32;0,54;não (cruza zero)
+País;Melhor ajuste;Ridge;South Asia;2.0C;0,89;0,06;1,98;sim
+País;Melhor ajuste;Ridge;Sub-Saharan Africa;2.0C;0,67;-0,24;1,96;não (cruza zero)
+País;Melhor ajuste;Ridge;Todas;2.0C;0,62;-0,16;1,61;não (cruza zero)
+País;Melhor ajuste;Ridge;East Asia & Pacific;3.0C;1,77;0,08;3,91;sim
+País;Melhor ajuste;Ridge;Europe & Central Asia;3.0C;0,66;-0,12;1,48;não (cruza zero)
+País;Melhor ajuste;Ridge;Latin America & Caribbean;3.0C;2,41;0,37;5,11;sim
+País;Melhor ajuste;Ridge;Middle East & North Africa;3.0C;1,18;-0,34;2,68;não (cruza zero)
+País;Melhor ajuste;Ridge;North America;3.0C;0,74;-0,29;2,06;não (cruza zero)
+País;Melhor ajuste;Ridge;South Asia;3.0C;1,62;-0,19;3,92;não (cruza zero)
+País;Melhor ajuste;Ridge;Sub-Saharan Africa;3.0C;1,96;0,02;4,59;sim
+País;Melhor ajuste;Ridge;Todas;3.0C;1,53;0,03;3,44;sim
+País;Monotônico;GB monotônico;East Asia & Pacific;1.5C;-1,51;-2,51;-0,31;sim
+País;Monotônico;GB monotônico;Europe & Central Asia;1.5C;-0,29;-1,3;-0,2;sim
+País;Monotônico;GB monotônico;Latin America & Caribbean;1.5C;-0,4;-1,08;0,04;não (cruza zero)
+País;Monotônico;GB monotônico;Middle East & North Africa;1.5C;-0,96;-2,07;-0,48;sim
+País;Monotônico;GB monotônico;North America;1.5C;0,07;-0,43;0,66;não (cruza zero)
+País;Monotônico;GB monotônico;South Asia;1.5C;-1,34;-2,67;-0,26;sim
+País;Monotônico;GB monotônico;Sub-Saharan Africa;1.5C;0,26;-0,41;0,21;não (cruza zero)
+País;Monotônico;GB monotônico;Todas;1.5C;-0,41;-1,04;-0,26;sim
+País;Monotônico;GB monotônico;East Asia & Pacific;2.0C;-2,46;-4,13;-1,28;sim
+País;Monotônico;GB monotônico;Europe & Central Asia;2.0C;-0,68;-2,23;-0,4;sim
+País;Monotônico;GB monotônico;Latin America & Caribbean;2.0C;-1,27;-2,58;-0,58;sim
+País;Monotônico;GB monotônico;Middle East & North Africa;2.0C;-1,65;-2,5;-1,04;sim
+País;Monotônico;GB monotônico;North America;2.0C;-0,68;-3,09;-0,21;sim
+País;Monotônico;GB monotônico;South Asia;2.0C;-0,84;-2,83;0,65;não (cruza zero)
+País;Monotônico;GB monotônico;Sub-Saharan Africa;2.0C;0,08;-1,35;0,24;não (cruza zero)
+País;Monotônico;GB monotônico;Todas;2.0C;-0,89;-2,01;-0,54;sim
+País;Monotônico;GB monotônico;East Asia & Pacific;3.0C;-1,68;-4,01;-0,75;sim
+País;Monotônico;GB monotônico;Europe & Central Asia;3.0C;-0,97;-3,24;-0,58;sim
+País;Monotônico;GB monotônico;Latin America & Caribbean;3.0C;-1,07;-3,0;-0,52;sim
+País;Monotônico;GB monotônico;Middle East & North Africa;3.0C;-1,72;-2,55;-0,81;sim
+País;Monotônico;GB monotônico;North America;3.0C;-2,32;-4,93;-1,01;sim
+País;Monotônico;GB monotônico;South Asia;3.0C;-1,36;-3,72;-0,31;sim
+País;Monotônico;GB monotônico;Sub-Saharan Africa;3.0C;-0,55;-2,21;-0,22;sim
+País;Monotônico;GB monotônico;Todas;3.0C;-1,08;-2,7;-0,85;sim
+Capitais;Melhor ajuste;Ridge;East Asia & Pacific;1.5C;0,02;-0,31;0,56;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Europe & Central Asia;1.5C;0,06;-0,12;0,35;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Latin America & Caribbean;1.5C;0,14;-0,14;0,55;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Middle East & North Africa;1.5C;0,32;-0,14;1,03;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;North America;1.5C;-0,58;-1,03;-0,29;sim
+Capitais;Melhor ajuste;Ridge;South Asia;1.5C;0,31;-0,13;0,84;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Sub-Saharan Africa;1.5C;0,2;-0,14;0,63;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Todas;1.5C;0,15;-0,13;0,55;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;East Asia & Pacific;2.0C;0,4;-0,38;1,56;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Europe & Central Asia;2.0C;0,14;-0,24;0,78;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Latin America & Caribbean;2.0C;0,58;-0,3;1,79;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Middle East & North Africa;2.0C;0,7;-0,02;1,66;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;North America;2.0C;-0,07;-0,36;0,32;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;South Asia;2.0C;0,99;0,02;2,23;sim
+Capitais;Melhor ajuste;Ridge;Sub-Saharan Africa;2.0C;0,52;-0,38;1,8;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Todas;2.0C;0,45;-0,22;1,42;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;East Asia & Pacific;3.0C;1,9;0,13;4,5;sim
+Capitais;Melhor ajuste;Ridge;Europe & Central Asia;3.0C;0,46;-0,22;1,38;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Latin America & Caribbean;3.0C;1,68;-0,07;3,97;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Middle East & North Africa;3.0C;0,78;-0,29;2,38;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;North America;3.0C;0,76;-0,01;1,96;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;South Asia;3.0C;1,84;-0,01;4,14;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Sub-Saharan Africa;3.0C;1,63;-0,25;4,21;não (cruza zero)
+Capitais;Melhor ajuste;Ridge;Todas;3.0C;1,22;-0,15;3,08;não (cruza zero)
+Capitais;Monotônico;GB monotônico;East Asia & Pacific;1.5C;-1,04;-2,55;-0,74;sim
+Capitais;Monotônico;GB monotônico;Europe & Central Asia;1.5C;-0,43;-1,35;-0,4;sim
+Capitais;Monotônico;GB monotônico;Latin America & Caribbean;1.5C;-0,28;-1,16;-0,06;sim
+Capitais;Monotônico;GB monotônico;Middle East & North Africa;1.5C;-1,17;-2,26;-0,94;sim
+Capitais;Monotônico;GB monotônico;North America;1.5C;-0,17;-3,27;0,34;não (cruza zero)
+Capitais;Monotônico;GB monotônico;South Asia;1.5C;-1,6;-2,64;-0,23;sim
+Capitais;Monotônico;GB monotônico;Sub-Saharan Africa;1.5C;0,13;-0,58;0,03;não (cruza zero)
+Capitais;Monotônico;GB monotônico;Todas;1.5C;-0,45;-1,19;-0,47;sim
+Capitais;Monotônico;GB monotônico;East Asia & Pacific;2.0C;-1,85;-3,94;-1,77;sim
+Capitais;Monotônico;GB monotônico;Europe & Central Asia;2.0C;-0,74;-2,21;-0,66;sim
+Capitais;Monotônico;GB monotônico;Latin America & Caribbean;2.0C;-1,27;-3,06;-1,29;sim
+Capitais;Monotônico;GB monotônico;Middle East & North Africa;2.0C;-1,3;-2,44;-1,11;sim
+Capitais;Monotônico;GB monotônico;North America;2.0C;-0,22;-2,67;0,39;não (cruza zero)
+Capitais;Monotônico;GB monotônico;South Asia;2.0C;-1,23;-2,63;0,35;não (cruza zero)
+Capitais;Monotônico;GB monotônico;Sub-Saharan Africa;2.0C;-0,16;-1,76;-0,07;sim
+Capitais;Monotônico;GB monotônico;Todas;2.0C;-0,85;-2,25;-0,84;sim
+Capitais;Monotônico;GB monotônico;East Asia & Pacific;3.0C;-1,24;-4,41;-1,32;sim
+Capitais;Monotônico;GB monotônico;Europe & Central Asia;3.0C;-1,16;-3,0;-1,06;sim
+Capitais;Monotônico;GB monotônico;Latin America & Caribbean;3.0C;-1,43;-3,41;-1,2;sim
+Capitais;Monotônico;GB monotônico;Middle East & North Africa;3.0C;-1,31;-2,73;-0,88;sim
+Capitais;Monotônico;GB monotônico;North America;3.0C;-1,71;-5,18;-0,84;sim
+Capitais;Monotônico;GB monotônico;South Asia;3.0C;-0,73;-3,54;0,32;não (cruza zero)
+Capitais;Monotônico;GB monotônico;Sub-Saharan Africa;3.0C;-0,66;-2,81;-0,42;sim
+Capitais;Monotônico;GB monotônico;Todas;3.0C;-1,08;-2,95;-1,08;sim
+Cidades;Melhor ajuste;Ridge;East Asia & Pacific;1.5C;0,46;0,23;0,82;sim
+Cidades;Melhor ajuste;Ridge;Europe & Central Asia;1.5C;0,2;0,08;0,39;sim
+Cidades;Melhor ajuste;Ridge;Latin America & Caribbean;1.5C;0,4;0,2;0,73;sim
+Cidades;Melhor ajuste;Ridge;Middle East & North Africa;1.5C;0,36;0,18;0,63;sim
+Cidades;Melhor ajuste;Ridge;North America;1.5C;-0,18;-0,24;0,03;não (cruza zero)
+Cidades;Melhor ajuste;Ridge;South Asia;1.5C;0,06;-0,04;0,31;não (cruza zero)
+Cidades;Melhor ajuste;Ridge;Sub-Saharan Africa;1.5C;0,1;0,01;0,28;sim
+Cidades;Melhor ajuste;Ridge;Todas;1.5C;0,24;0,1;0,5;sim
+Cidades;Melhor ajuste;Ridge;East Asia & Pacific;2.0C;0,83;0,43;1,45;sim
+Cidades;Melhor ajuste;Ridge;Europe & Central Asia;2.0C;0,23;0,03;0,62;sim
+Cidades;Melhor ajuste;Ridge;Latin America & Caribbean;2.0C;0,96;0,6;1,49;sim
+Cidades;Melhor ajuste;Ridge;Middle East & North Africa;2.0C;0,71;0,37;1,12;sim
+Cidades;Melhor ajuste;Ridge;North America;2.0C;0,3;0,14;0,57;sim
+Cidades;Melhor ajuste;Ridge;South Asia;2.0C;0,26;0,07;0,59;sim
+Cidades;Melhor ajuste;Ridge;Sub-Saharan Africa;2.0C;0,61;0,3;1,1;sim
+Cidades;Melhor ajuste;Ridge;Todas;2.0C;0,57;0,28;1,02;sim
+Cidades;Melhor ajuste;Ridge;East Asia & Pacific;3.0C;1,83;1,1;2,9;sim
+Cidades;Melhor ajuste;Ridge;Europe & Central Asia;3.0C;0,79;0,43;1,24;sim
+Cidades;Melhor ajuste;Ridge;Latin America & Caribbean;3.0C;2,22;1,39;3,35;sim
+Cidades;Melhor ajuste;Ridge;Middle East & North Africa;3.0C;1,27;0,67;2,1;sim
+Cidades;Melhor ajuste;Ridge;North America;3.0C;0,87;0,44;1,56;sim
+Cidades;Melhor ajuste;Ridge;South Asia;3.0C;0,79;0,33;1,55;sim
+Cidades;Melhor ajuste;Ridge;Sub-Saharan Africa;3.0C;1,89;1,13;2,89;sim
+Cidades;Melhor ajuste;Ridge;Todas;3.0C;1,4;0,81;2,26;sim
+Cidades;Monotônico;GB monotônico;East Asia & Pacific;1.5C;-0,26;-0,74;-0,03;sim
+Cidades;Monotônico;GB monotônico;Europe & Central Asia;1.5C;-0,11;-0,33;-0,01;sim
+Cidades;Monotônico;GB monotônico;Latin America & Caribbean;1.5C;-0,15;-0,42;-0,02;sim
+Cidades;Monotônico;GB monotônico;Middle East & North Africa;1.5C;-0,6;-1,1;-0,2;sim
+Cidades;Monotônico;GB monotônico;North America;1.5C;-0,23;-0,35;-0,04;sim
+Cidades;Monotônico;GB monotônico;South Asia;1.5C;-0,28;-0,52;-0,1;sim
+Cidades;Monotônico;GB monotônico;Sub-Saharan Africa;1.5C;0,16;-0,13;0,3;não (cruza zero)
+Cidades;Monotônico;GB monotônico;Todas;1.5C;-0,21;-0,53;-0,08;sim
+Cidades;Monotônico;GB monotônico;East Asia & Pacific;2.0C;-0,66;-1,67;-0,27;sim
+Cidades;Monotônico;GB monotônico;Europe & Central Asia;2.0C;-0,46;-0,87;-0,2;sim
+Cidades;Monotônico;GB monotônico;Latin America & Caribbean;2.0C;-0,32;-0,82;-0,09;sim
+Cidades;Monotônico;GB monotônico;Middle East & North Africa;2.0C;-1,41;-2,71;-0,8;sim
+Cidades;Monotônico;GB monotônico;North America;2.0C;-0,39;-0,72;-0,16;sim
+Cidades;Monotônico;GB monotônico;South Asia;2.0C;-0,55;-1,02;-0,19;sim
+Cidades;Monotônico;GB monotônico;Sub-Saharan Africa;2.0C;0,15;-0,65;0,25;não (cruza zero)
+Cidades;Monotônico;GB monotônico;Todas;2.0C;-0,52;-1,19;-0,27;sim
+Cidades;Monotônico;GB monotônico;East Asia & Pacific;3.0C;-0,76;-2,0;-0,23;sim
+Cidades;Monotônico;GB monotônico;Europe & Central Asia;3.0C;-0,69;-1,25;-0,2;sim
+Cidades;Monotônico;GB monotônico;Latin America & Caribbean;3.0C;-0,85;-1,62;-0,24;sim
+Cidades;Monotônico;GB monotônico;Middle East & North Africa;3.0C;-1,59;-2,73;-0,64;sim
+Cidades;Monotônico;GB monotônico;North America;3.0C;-1,19;-1,78;-0,48;sim
+Cidades;Monotônico;GB monotônico;South Asia;3.0C;-1,28;-2,92;-0,39;sim
+Cidades;Monotônico;GB monotônico;Sub-Saharan Africa;3.0C;-0,31;-2,01;-0,07;sim
+Cidades;Monotônico;GB monotônico;Todas;3.0C;-0,93;-2,04;-0,37;sim

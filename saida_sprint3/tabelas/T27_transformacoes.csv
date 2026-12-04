@@ -1,0 +1,10 @@
+﻿;assimetria antes;assimetria depois;transformação
+Tmax95pctl_days;9,88;-4,92;log1p
+arbovirus_days;1,56;-0,84;log1p
+drought_days;-0,01;-0,01;—
+heatwave_count;-0,44;-0,44;—
+heatwave_duration;12,64;0,25;log1p
+malaria_days;1,11;-1,42;log1p
+pr90pctl_days;4,73;-6,49;log1p
+pr_highest;0,9;0,9;—
+indice_calor;1,52;1,52;—

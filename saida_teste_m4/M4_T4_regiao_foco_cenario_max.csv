@@ -1,0 +1,22 @@
+﻿Recorte;Versão;Δ médio;IC 5%;IC 95%;Significativo?
+País;A – Original;3,49;0,98;5,74;sim
+País;B – Sem vetores;5,49;1,52;7,47;sim
+País;C – Monotônico;-1,68;-4,4;-1,07;sim
+País;D – Vetores congelados;3,23;0,8;5,58;sim
+País;E – Ondas de calor congeladas;2,27;0,13;3,76;sim
+Capitais;A – Original;2,82;-1,76;4,53;não (cruza zero)
+Capitais;B – Sem vetores;5,94;1,58;8,48;sim
+Capitais;C – Monotônico;-1,73;-5,17;-1,05;sim
+Capitais;D – Vetores congelados;2,46;-1,86;4,73;não (cruza zero)
+Capitais;E – Ondas de calor congeladas;2,09;-0,94;3,25;não (cruza zero)
+Cidades;A – Original;4,74;2,43;6,09;sim
+Cidades;B – Sem vetores;5,64;2,0;6,1;sim
+Cidades;C – Monotônico;0,04;-2,2;-0,07;sim
+Cidades;D – Vetores congelados;2,95;1,57;5,11;sim
+Cidades;E – Ondas de calor congeladas;3,87;1,33;4,62;sim
+País;Contribuição dos vetores (A − D);0,26;-0,48;0,6;não (cruza zero)
+País;Contribuição das ondas de calor (A − E);1,22;-0,26;3,04;não (cruza zero)
+Capitais;Contribuição dos vetores (A − D);0,36;-0,36;0,53;não (cruza zero)
+Capitais;Contribuição das ondas de calor (A − E);0,73;-0,87;3,77;não (cruza zero)
+Cidades;Contribuição dos vetores (A − D);1,79;0,15;1,55;sim
+Cidades;Contribuição das ondas de calor (A − E);0,87;0,25;2,58;sim

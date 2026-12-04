@@ -1,0 +1,14 @@
+,tipo,nulos,nulos_%,codigo_-9999,distintos
+loc_id,int64,0,0.0,0,996
+city,object,0,0.0,0,993
+country,object,0,0.0,0,140
+latitude,float64,0,0.0,0,996
+longitude,float64,0,0.0,0,996
+hazard,object,0,0.0,0,14
+scenario,object,0,0.0,0,4
+model,object,0,0.0,0,9
+model_rank,int64,0,0.0,0,3
+indicator,object,0,0.0,0,2
+threshold,float64,167328,25.0,0,22
+mean_estimate,float64,0,0.0,6764,138930
+stdev_estimate,float64,0,0.0,6764,138050

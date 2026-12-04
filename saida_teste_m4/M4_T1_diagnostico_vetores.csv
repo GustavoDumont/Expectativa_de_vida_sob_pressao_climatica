@@ -1,0 +1,17 @@
+﻿Variável;Região;Cidades;Mediana histórico;Mediana 3.0C;Variação média (dias);% cidades em que diminui
+malaria_days;East Asia & Pacific;253;77,2;73,8;-17,2;59,3
+malaria_days;Europe & Central Asia;135;20,5;30,6;5,6;14,1
+malaria_days;Latin America & Caribbean;116;116,7;110,3;-4,0;38,8
+malaria_days;Middle East & North Africa;86;70,6;70,9;-5,9;77,9
+malaria_days;North America;56;57,0;62,4;4,0;28,6
+malaria_days;South Asia;231;108,4;81,8;-18,5;86,1
+malaria_days;Sub-Saharan Africa;114;211,4;191,4;-13,0;61,4
+malaria_days;Todas;991;77,4;73,8;-10,2;57,1
+arbovirus_days;East Asia & Pacific;253;42,5;48,6;14,1;23,7
+arbovirus_days;Europe & Central Asia;135;3,8;7,4;4,1;9,6
+arbovirus_days;Latin America & Caribbean;116;19,1;41,0;16,9;15,5
+arbovirus_days;Middle East & North Africa;86;38,8;42,3;2,0;51,2
+arbovirus_days;North America;56;18,9;30,9;5,9;16,1
+arbovirus_days;South Asia;231;86,5;80,5;-5,9;68,8
+arbovirus_days;Sub-Saharan Africa;114;114,4;127,0;28,2;14,9
+arbovirus_days;Todas;991;45,6;50,2;8,5;32,3

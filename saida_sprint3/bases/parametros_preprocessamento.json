@@ -1,0 +1,69 @@
+{
+  "riscos_modelo": [
+    "Tmax95pctl_days",
+    "arbovirus_days",
+    "drought_days",
+    "heatwave_count",
+    "heatwave_duration",
+    "malaria_days",
+    "pr90pctl_days",
+    "pr_highest",
+    "indice_calor"
+  ],
+  "riscos": [
+    "CDD21",
+    "Tmax35_days",
+    "Tmax40_days",
+    "Tmax95pctl_days",
+    "Tmax_highest",
+    "arbovirus_days",
+    "drought_days",
+    "heatwave_count",
+    "heatwave_duration",
+    "malaria_days",
+    "pr90pctl_days",
+    "pr_highest"
+  ],
+  "log": [
+    "Tmax95pctl_days",
+    "arbovirus_days",
+    "heatwave_duration",
+    "malaria_days",
+    "pr90pctl_days"
+  ],
+  "removidos": [
+    "Twb31_days",
+    "landsliderisk_days"
+  ],
+  "grupo_calor": [
+    "Tmax_highest",
+    "Tmax35_days",
+    "Tmax40_days",
+    "CDD21"
+  ],
+  "media_ref_calor": {
+    "Tmax_highest": 36.44342693541204,
+    "Tmax35_days": 31.846064101756475,
+    "Tmax40_days": 8.152898178243861,
+    "CDD21": 1105.12987146745
+  },
+  "dp_ref_calor": {
+    "Tmax_highest": 5.0350224684370914,
+    "Tmax35_days": 48.27097066629403,
+    "Tmax40_days": 20.772551512109555,
+    "CDD21": 854.1940524756494
+  },
+  "cenario_historico": "1995 - 2014",
+  "cenarios": [
+    "1995 - 2014",
+    "1.5C",
+    "2.0C",
+    "3.0C"
+  ],
+  "aquecimento": {
+    "1995 - 2014": 0.7,
+    "1.5C": 1.5,
+    "2.0C": 2.0,
+    "3.0C": 3.0
+  }
+}

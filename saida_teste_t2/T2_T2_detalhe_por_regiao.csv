@@ -1,0 +1,127 @@
+﻿Recorte;Versão;Modelo;Região;n;MAE;Viés (previsto − real);ρ dentro da região
+País;Só renda;Ridge;East Asia & Pacific;15;3,634;-2,957;0,87
+País;Só renda;Ridge;Europe & Central Asia;37;2,73;-0,429;0,777
+País;Só renda;Ridge;Latin America & Caribbean;22;3,058;-1,873;0,749
+País;Só renda;Ridge;Middle East & North Africa;18;6,276;-5,005;0,703
+País;Só renda;Ridge;North America;2;1,29;-1,105;
+País;Só renda;Ridge;South Asia;6;2,642;-2,59;0,655
+País;Só renda;Ridge;Sub-Saharan Africa;39;11,474;11,44;0,384
+País;Só renda;Random Forest;East Asia & Pacific;15;3,596;-2,919;0,87
+País;Só renda;Random Forest;Europe & Central Asia;37;2,67;-0,226;0,777
+País;Só renda;Random Forest;Latin America & Caribbean;22;3,059;-1,813;0,749
+País;Só renda;Random Forest;Middle East & North Africa;18;6,363;-5,001;0,703
+País;Só renda;Random Forest;North America;2;1,29;-0,963;
+País;Só renda;Random Forest;South Asia;6;2,725;-2,713;0,655
+País;Só renda;Random Forest;Sub-Saharan Africa;39;12,0;11,963;0,384
+País;Só riscos;Ridge;East Asia & Pacific;15;9,551;-8,036;0,0
+País;Só riscos;Ridge;Europe & Central Asia;37;6,557;-6,07;0,287
+País;Só riscos;Ridge;Latin America & Caribbean;22;7,061;-5,814;0,156
+País;Só riscos;Ridge;Middle East & North Africa;18;11,401;-10,233;-0,313
+País;Só riscos;Ridge;North America;2;6,925;-6,925;
+País;Só riscos;Ridge;South Asia;6;6,485;3,308;-0,657
+País;Só riscos;Ridge;Sub-Saharan Africa;39;17,355;16,057;0,163
+País;Só riscos;Random Forest;East Asia & Pacific;15;9,218;-7,361;0,129
+País;Só riscos;Random Forest;Europe & Central Asia;37;6,193;-5,118;0,09
+País;Só riscos;Random Forest;Latin America & Caribbean;22;8,018;-6,683;0,056
+País;Só riscos;Random Forest;Middle East & North Africa;18;7,572;-6,474;-0,193
+País;Só riscos;Random Forest;North America;2;5,31;-5,31;
+País;Só riscos;Random Forest;South Asia;6;6,966;1,736;-0,714
+País;Só riscos;Random Forest;Sub-Saharan Africa;39;16,582;16,563;0,031
+País;Riscos + renda;Ridge;East Asia & Pacific;15;4,564;-3,843;0,736
+País;Riscos + renda;Ridge;Europe & Central Asia;37;2,963;2,219;0,714
+País;Riscos + renda;Ridge;Latin America & Caribbean;22;3,911;-3,02;0,665
+País;Riscos + renda;Ridge;Middle East & North Africa;18;6,138;-5,691;0,752
+País;Riscos + renda;Ridge;North America;2;1,383;-0,063;
+País;Riscos + renda;Ridge;South Asia;6;2,568;-2,018;0,314
+País;Riscos + renda;Ridge;Sub-Saharan Africa;39;11,175;10,907;0,307
+País;Riscos + renda;Random Forest;East Asia & Pacific;15;3,659;-3,005;0,793
+País;Riscos + renda;Random Forest;Europe & Central Asia;37;2,323;0,553;0,707
+País;Riscos + renda;Random Forest;Latin America & Caribbean;22;5,153;-3,756;0,532
+País;Riscos + renda;Random Forest;Middle East & North Africa;18;4,856;-4,273;0,75
+País;Riscos + renda;Random Forest;North America;2;0,739;-0,664;
+País;Riscos + renda;Random Forest;South Asia;6;5,891;-3,41;-0,771
+País;Riscos + renda;Random Forest;Sub-Saharan Africa;39;12,726;12,694;0,183
+Capitais;Só renda;Ridge;East Asia & Pacific;12;3,72;-2,881;0,844
+Capitais;Só renda;Ridge;Europe & Central Asia;36;2,807;-0,545;0,777
+Capitais;Só renda;Ridge;Latin America & Caribbean;20;3,235;-2,013;0,713
+Capitais;Só renda;Ridge;Middle East & North Africa;18;6,373;-5,212;0,703
+Capitais;Só renda;Ridge;North America;2;1,331;-1,331;
+Capitais;Só renda;Ridge;South Asia;5;3,248;-3,248;0,707
+Capitais;Só renda;Ridge;Sub-Saharan Africa;37;11,619;11,583;0,4
+Capitais;Só renda;Random Forest;East Asia & Pacific;12;3,677;-2,83;0,844
+Capitais;Só renda;Random Forest;Europe & Central Asia;36;2,736;-0,357;0,777
+Capitais;Só renda;Random Forest;Latin America & Caribbean;20;3,227;-1,94;0,713
+Capitais;Só renda;Random Forest;Middle East & North Africa;18;6,466;-5,202;0,703
+Capitais;Só renda;Random Forest;North America;2;1,29;-1,162;
+Capitais;Só renda;Random Forest;South Asia;5;3,403;-3,403;0,707
+Capitais;Só renda;Random Forest;Sub-Saharan Africa;37;12,236;12,196;0,4
+Capitais;Só riscos;Ridge;East Asia & Pacific;12;9,824;-8,119;-0,238
+Capitais;Só riscos;Ridge;Europe & Central Asia;36;6,793;-6,375;0,21
+Capitais;Só riscos;Ridge;Latin America & Caribbean;20;6,514;-4,954;0,095
+Capitais;Só riscos;Ridge;Middle East & North Africa;18;10,608;-9,32;-0,286
+Capitais;Só riscos;Ridge;North America;2;9,194;-9,194;
+Capitais;Só riscos;Ridge;South Asia;5;6,561;2,976;-0,6
+Capitais;Só riscos;Ridge;Sub-Saharan Africa;37;17,079;16,005;0,135
+Capitais;Só riscos;Random Forest;East Asia & Pacific;12;9,176;-6,589;0,168
+Capitais;Só riscos;Random Forest;Europe & Central Asia;36;6,834;-5,972;-0,159
+Capitais;Só riscos;Random Forest;Latin America & Caribbean;20;8,29;-7,761;0,017
+Capitais;Só riscos;Random Forest;Middle East & North Africa;18;8,438;-7,756;-0,164
+Capitais;Só riscos;Random Forest;North America;2;6,487;-6,487;
+Capitais;Só riscos;Random Forest;South Asia;5;6,785;2,918;-0,1
+Capitais;Só riscos;Random Forest;Sub-Saharan Africa;37;16,799;16,779;0,142
+Capitais;Riscos + renda;Ridge;East Asia & Pacific;12;5,084;-4,585;0,685
+Capitais;Riscos + renda;Ridge;Europe & Central Asia;36;3,26;2,594;0,707
+Capitais;Riscos + renda;Ridge;Latin America & Caribbean;20;3,628;-2,71;0,669
+Capitais;Riscos + renda;Ridge;Middle East & North Africa;18;6,131;-5,508;0,725
+Capitais;Riscos + renda;Ridge;North America;2;1,316;-1,084;
+Capitais;Riscos + renda;Ridge;South Asia;5;3,753;-3,105;0,7
+Capitais;Riscos + renda;Ridge;Sub-Saharan Africa;37;11,025;11,025;0,285
+Capitais;Riscos + renda;Random Forest;East Asia & Pacific;12;3,849;-3,636;0,853
+Capitais;Riscos + renda;Random Forest;Europe & Central Asia;36;2,456;0,206;0,717
+Capitais;Riscos + renda;Random Forest;Latin America & Caribbean;20;5,117;-4,411;0,668
+Capitais;Riscos + renda;Random Forest;Middle East & North Africa;18;5,385;-4,286;0,697
+Capitais;Riscos + renda;Random Forest;North America;2;1,458;-1,453;
+Capitais;Riscos + renda;Random Forest;South Asia;5;6,675;-3,588;-0,3
+Capitais;Riscos + renda;Random Forest;Sub-Saharan Africa;37;13,004;12,969;0,093
+Cidades;Só renda;Ridge;East Asia & Pacific;253;3,415;-2,432;0,751
+Cidades;Só renda;Ridge;Europe & Central Asia;135;2,646;0,33;0,811
+Cidades;Só renda;Ridge;Latin America & Caribbean;116;1,454;-1,094;0,55
+Cidades;Só renda;Ridge;Middle East & North Africa;86;6,42;-3,642;0,293
+Cidades;Só renda;Ridge;North America;56;1,203;0,8;
+Cidades;Só renda;Ridge;South Asia;231;1,952;-1,952;0,292
+Cidades;Só renda;Ridge;Sub-Saharan Africa;114;11,787;11,781;-0,047
+Cidades;Só renda;Random Forest;East Asia & Pacific;253;3,412;-2,425;0,751
+Cidades;Só renda;Random Forest;Europe & Central Asia;135;2,641;0,341;0,811
+Cidades;Só renda;Random Forest;Latin America & Caribbean;116;1,472;-1,114;0,55
+Cidades;Só renda;Random Forest;Middle East & North Africa;86;6,42;-3,641;0,293
+Cidades;Só renda;Random Forest;North America;56;1,218;0,821;
+Cidades;Só renda;Random Forest;South Asia;231;1,975;-1,975;0,292
+Cidades;Só renda;Random Forest;Sub-Saharan Africa;114;11,763;11,758;-0,047
+Cidades;Só riscos;Ridge;East Asia & Pacific;253;6,649;-6,377;0,383
+Cidades;Só riscos;Ridge;Europe & Central Asia;135;4,712;-2,073;0,336
+Cidades;Só riscos;Ridge;Latin America & Caribbean;116;5,5;-3,471;0,379
+Cidades;Só riscos;Ridge;Middle East & North Africa;86;6,698;-3,771;0,109
+Cidades;Só riscos;Ridge;North America;56;6,116;-6,116;0,489
+Cidades;Só riscos;Ridge;South Asia;231;6,089;5,937;-0,332
+Cidades;Só riscos;Ridge;Sub-Saharan Africa;114;15,978;15,903;0,138
+Cidades;Só riscos;Random Forest;East Asia & Pacific;253;4,077;-3,504;0,327
+Cidades;Só riscos;Random Forest;Europe & Central Asia;135;5,091;-1,038;0,018
+Cidades;Só riscos;Random Forest;Latin America & Caribbean;116;7,072;-6,426;0,26
+Cidades;Só riscos;Random Forest;Middle East & North Africa;86;4,406;-2,179;0,092
+Cidades;Só riscos;Random Forest;North America;56;5,973;-5,973;0,306
+Cidades;Só riscos;Random Forest;South Asia;231;4,803;1,501;-0,458
+Cidades;Só riscos;Random Forest;Sub-Saharan Africa;114;16,538;16,467;0,321
+Cidades;Riscos + renda;Ridge;East Asia & Pacific;253;3,12;-2,551;0,672
+Cidades;Riscos + renda;Ridge;Europe & Central Asia;135;2,739;1,094;0,828
+Cidades;Riscos + renda;Ridge;Latin America & Caribbean;116;2,888;-1,949;0,585
+Cidades;Riscos + renda;Ridge;Middle East & North Africa;86;7,079;-4,187;0,323
+Cidades;Riscos + renda;Ridge;North America;56;2,22;1,811;-0,243
+Cidades;Riscos + renda;Ridge;South Asia;231;2,133;-1,993;-0,152
+Cidades;Riscos + renda;Ridge;Sub-Saharan Africa;114;11,088;11,026;0,016
+Cidades;Riscos + renda;Random Forest;East Asia & Pacific;253;2,831;-1,831;0,666
+Cidades;Riscos + renda;Random Forest;Europe & Central Asia;135;2,825;1,283;0,66
+Cidades;Riscos + renda;Random Forest;Latin America & Caribbean;116;3,461;-2,866;0,484
+Cidades;Riscos + renda;Random Forest;Middle East & North Africa;86;6,41;-3,839;0,386
+Cidades;Riscos + renda;Random Forest;North America;56;1,753;1,275;-0,139
+Cidades;Riscos + renda;Random Forest;South Asia;231;3,535;-2,967;-0,286
+Cidades;Riscos + renda;Random Forest;Sub-Saharan Africa;114;12,915;12,915;0,061

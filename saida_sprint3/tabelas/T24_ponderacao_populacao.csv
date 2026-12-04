@@ -1,0 +1,13 @@
+﻿;diferença média |ponderada − simples|;países com diferença > 10%
+CDD21;63,18;33
+Tmax35_days;2,38;44
+Tmax40_days;0,65;32
+Tmax95pctl_days;1,83;13
+Tmax_highest;0,48;3
+arbovirus_days;6,29;42
+drought_days;2,82;13
+heatwave_count;0,14;15
+heatwave_duration;1,31;21
+malaria_days;8,59;30
+pr90pctl_days;1,46;7
+pr_highest;1,34;17

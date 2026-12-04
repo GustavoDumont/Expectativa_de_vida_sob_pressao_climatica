@@ -1,0 +1,73 @@
+﻿Modelo;Agrupamento;Grupo;Cenário;Países;Δ modelo completo;Δ (mediana);IC 5%;IC 95%;Significativo?
+M2 – Renda + clima + interação;Faixa de renda;Baixa;1.5C;26;-0,08;-0,06;-0,21;0,07;não (cruza zero)
+M2 – Renda + clima + interação;Faixa de renda;Média-baixa;1.5C;39;0,01;0,02;-0,06;0,1;não (cruza zero)
+M2 – Renda + clima + interação;Faixa de renda;Média-alta;1.5C;35;0,04;0,04;-0,01;0,08;não (cruza zero)
+M2 – Renda + clima + interação;Faixa de renda;Alta;1.5C;39;0,03;0,03;-0,08;0,1;não (cruza zero)
+M2 – Renda + clima + interação;Região;East Asia & Pacific;1.5C;15;0,12;0,12;0,02;0,21;sim
+M2 – Renda + clima + interação;Região;Europe & Central Asia;1.5C;37;-0,03;-0,04;-0,07;-0,01;sim
+M2 – Renda + clima + interação;Região;Latin America & Caribbean;1.5C;22;0,09;0,1;0,01;0,17;sim
+M2 – Renda + clima + interação;Região;Middle East & North Africa;1.5C;18;-0,11;-0,12;-0,25;-0,0;não (cruza zero)
+M2 – Renda + clima + interação;Região;North America;1.5C;2;-0,03;-0,03;-0,04;-0,01;sim
+M2 – Renda + clima + interação;Região;South Asia;1.5C;6;0,0;0,01;-0,05;0,07;não (cruza zero)
+M2 – Renda + clima + interação;Região;Sub-Saharan Africa;1.5C;39;0,01;0,03;-0,11;0,15;não (cruza zero)
+M2 – Renda + clima + interação;Todas;Todas;1.5C;139;0,01;0,01;-0,05;0,07;não (cruza zero)
+M2 – Renda + clima + interação;Faixa de renda;Baixa;2.0C;26;-0,12;-0,07;-0,46;0,31;não (cruza zero)
+M2 – Renda + clima + interação;Faixa de renda;Média-baixa;2.0C;39;0,13;0,15;-0,08;0,41;não (cruza zero)
+M2 – Renda + clima + interação;Faixa de renda;Média-alta;2.0C;35;0,12;0,12;-0,04;0,26;não (cruza zero)
+M2 – Renda + clima + interação;Faixa de renda;Alta;2.0C;39;0,1;0,09;-0,01;0,16;não (cruza zero)
+M2 – Renda + clima + interação;Região;East Asia & Pacific;2.0C;15;0,25;0,25;0,04;0,45;sim
+M2 – Renda + clima + interação;Região;Europe & Central Asia;2.0C;37;-0,06;-0,07;-0,13;-0,02;sim
+M2 – Renda + clima + interação;Região;Latin America & Caribbean;2.0C;22;0,28;0,28;0,04;0,5;sim
+M2 – Renda + clima + interação;Região;Middle East & North Africa;2.0C;18;-0,19;-0,19;-0,34;-0,06;sim
+M2 – Renda + clima + interação;Região;North America;2.0C;2;0,01;0,0;-0,1;0,08;não (cruza zero)
+M2 – Renda + clima + interação;Região;South Asia;2.0C;6;0,13;0,15;0,02;0,29;sim
+M2 – Renda + clima + interação;Região;Sub-Saharan Africa;2.0C;39;0,13;0,19;-0,21;0,55;não (cruza zero)
+M2 – Renda + clima + interação;Todas;Todas;2.0C;139;0,07;0,09;-0,09;0,26;não (cruza zero)
+M2 – Renda + clima + interação;Faixa de renda;Baixa;3.0C;26;-0,24;-0,17;-0,85;0,57;não (cruza zero)
+M2 – Renda + clima + interação;Faixa de renda;Média-baixa;3.0C;39;0,37;0,42;-0,0;0,86;não (cruza zero)
+M2 – Renda + clima + interação;Faixa de renda;Média-alta;3.0C;35;0,33;0,33;-0,02;0,65;não (cruza zero)
+M2 – Renda + clima + interação;Faixa de renda;Alta;3.0C;39;0,3;0,27;-0,09;0,55;não (cruza zero)
+M2 – Renda + clima + interação;Região;East Asia & Pacific;3.0C;15;0,66;0,68;0,28;1,05;sim
+M2 – Renda + clima + interação;Região;Europe & Central Asia;3.0C;37;-0,14;-0,15;-0,26;-0,05;sim
+M2 – Renda + clima + interação;Região;Latin America & Caribbean;3.0C;22;0,76;0,76;0,23;1,25;sim
+M2 – Renda + clima + interação;Região;Middle East & North Africa;3.0C;18;0,05;0,03;-0,53;0,52;não (cruza zero)
+M2 – Renda + clima + interação;Região;North America;3.0C;2;0,01;-0,01;-0,2;0,15;não (cruza zero)
+M2 – Renda + clima + interação;Região;South Asia;3.0C;6;0,04;0,06;-0,25;0,39;não (cruza zero)
+M2 – Renda + clima + interação;Região;Sub-Saharan Africa;3.0C;39;0,22;0,33;-0,4;1,04;não (cruza zero)
+M2 – Renda + clima + interação;Todas;Todas;3.0C;139;0,23;0,25;-0,09;0,61;não (cruza zero)
+M3 – Interação com sinais restritos;Faixa de renda;Baixa;1.5C;26;-0,11;-0,11;-0,18;-0,05;sim
+M3 – Interação com sinais restritos;Faixa de renda;Média-baixa;1.5C;39;-0,04;-0,04;-0,09;-0,01;sim
+M3 – Interação com sinais restritos;Faixa de renda;Média-alta;1.5C;35;-0,03;-0,03;-0,05;-0,01;sim
+M3 – Interação com sinais restritos;Faixa de renda;Alta;1.5C;39;-0,03;-0,03;-0,1;-0,01;sim
+M3 – Interação com sinais restritos;Região;East Asia & Pacific;1.5C;15;0,01;0,02;-0,05;0,07;não (cruza zero)
+M3 – Interação com sinais restritos;Região;Europe & Central Asia;1.5C;37;-0,04;-0,04;-0,07;-0,03;sim
+M3 – Interação com sinais restritos;Região;Latin America & Caribbean;1.5C;22;-0,0;-0,0;-0,02;0,01;não (cruza zero)
+M3 – Interação com sinais restritos;Região;Middle East & North Africa;1.5C;18;-0,18;-0,18;-0,31;-0,1;sim
+M3 – Interação com sinais restritos;Região;North America;1.5C;2;-0,01;-0,01;-0,03;-0,0;não (cruza zero)
+M3 – Interação com sinais restritos;Região;South Asia;1.5C;6;-0,02;-0,01;-0,07;0,03;não (cruza zero)
+M3 – Interação com sinais restritos;Região;Sub-Saharan Africa;1.5C;39;-0,06;-0,05;-0,1;-0,02;sim
+M3 – Interação com sinais restritos;Todas;Todas;1.5C;139;-0,05;-0,05;-0,09;-0,02;sim
+M3 – Interação com sinais restritos;Faixa de renda;Baixa;2.0C;26;-0,21;-0,2;-0,41;-0,04;sim
+M3 – Interação com sinais restritos;Faixa de renda;Média-baixa;2.0C;39;-0,04;-0,04;-0,18;0,09;não (cruza zero)
+M3 – Interação com sinais restritos;Faixa de renda;Média-alta;2.0C;35;-0,08;-0,08;-0,15;-0,03;sim
+M3 – Interação com sinais restritos;Faixa de renda;Alta;2.0C;39;-0,03;-0,03;-0,09;-0,0;não (cruza zero)
+M3 – Interação com sinais restritos;Região;East Asia & Pacific;2.0C;15;0,01;0,02;-0,11;0,13;não (cruza zero)
+M3 – Interação com sinais restritos;Região;Europe & Central Asia;2.0C;37;-0,08;-0,08;-0,13;-0,05;sim
+M3 – Interação com sinais restritos;Região;Latin America & Caribbean;2.0C;22;-0,06;-0,06;-0,15;0,01;não (cruza zero)
+M3 – Interação com sinais restritos;Região;Middle East & North Africa;2.0C;18;-0,26;-0,25;-0,4;-0,15;sim
+M3 – Interação com sinais restritos;Região;North America;2.0C;2;-0,03;-0,04;-0,1;-0,01;sim
+M3 – Interação com sinais restritos;Região;South Asia;2.0C;6;0,05;0,05;-0,06;0,16;não (cruza zero)
+M3 – Interação com sinais restritos;Região;Sub-Saharan Africa;2.0C;39;-0,07;-0,07;-0,21;0,06;não (cruza zero)
+M3 – Interação com sinais restritos;Todas;Todas;2.0C;139;-0,08;-0,08;-0,18;0,0;não (cruza zero)
+M3 – Interação com sinais restritos;Faixa de renda;Baixa;3.0C;26;-0,38;-0,36;-0,79;-0,0;não (cruza zero)
+M3 – Interação com sinais restritos;Faixa de renda;Média-baixa;3.0C;39;0,05;0,04;-0,21;0,3;não (cruza zero)
+M3 – Interação com sinais restritos;Faixa de renda;Média-alta;3.0C;35;-0,12;-0,12;-0,27;-0,01;sim
+M3 – Interação com sinais restritos;Faixa de renda;Alta;3.0C;39;-0,07;-0,07;-0,29;0,01;não (cruza zero)
+M3 – Interação com sinais restritos;Região;East Asia & Pacific;3.0C;15;0,19;0,21;-0,07;0,46;não (cruza zero)
+M3 – Interação com sinais restritos;Região;Europe & Central Asia;3.0C;37;-0,17;-0,18;-0,28;-0,1;sim
+M3 – Interação com sinais restritos;Região;Latin America & Caribbean;3.0C;22;0,04;0,05;-0,12;0,19;não (cruza zero)
+M3 – Interação com sinais restritos;Região;Middle East & North Africa;3.0C;18;-0,29;-0,3;-0,64;-0,09;sim
+M3 – Interação com sinais restritos;Região;North America;3.0C;2;-0,08;-0,09;-0,23;-0,02;sim
+M3 – Interação com sinais restritos;Região;South Asia;3.0C;6;-0,0;0,01;-0,29;0,29;não (cruza zero)
+M3 – Interação com sinais restritos;Região;Sub-Saharan Africa;3.0C;39;-0,18;-0,19;-0,55;0,11;não (cruza zero)
+M3 – Interação com sinais restritos;Todas;Todas;3.0C;139;-0,11;-0,12;-0,32;0,06;não (cruza zero)
