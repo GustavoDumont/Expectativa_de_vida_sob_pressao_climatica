@@ -1,7 +1,3 @@
----
-title: 'EXPECTATIVA DE VIDA SOB PRESSÃO CLIMÁTICA – Sprint 3'
----
-
 ## EXPECTATIVA DE VIDA SOB PRESSÃO CLIMÁTICA
 
 _Em busca de regiões que apresentam maior vulnerabilidade em cenários de aquecimento global_
