@@ -4,6 +4,8 @@ _Em busca de regiões que apresentam maior vulnerabilidade em cenários de aquec
 
 Trabalho do curso de **Ciência de Dados** da PUC Minas que investiga se os países cujas cidades estão mais expostas a riscos climáticos (calor extremo, seca, chuva intensa e condições favoráveis a mosquitos) têm, ou terão, menor expectativa de vida, e onde esse efeito pesa mais.
 
+> 🎯 **Apresentação:** [baixar a apresentação (PowerPoint)](https://github.com/GustavoDumont/Expectativa_de_vida_sob_pressao_climatica/raw/main/Expectativa_de_Vida_sob_Pressao_Climatica.pptx), com a história do estudo, os principais resultados e um apêndice técnico.
+
 > 📄 **Documentação completa:** [`docs.md`](docs.md) traz o problema, os objetivos, o dicionário de dados, a análise exploratória, o pré-processamento, todos os modelos e testes, os resultados e as referências.
 
 ---
